@@ -1,0 +1,8 @@
+# Arquivos locais e relatórios brutos
+.env
+.env.*
+*.log
+/resumo.json
+node_modules/
+.vscode/
+.DS_Store

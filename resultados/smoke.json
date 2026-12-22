@@ -1,0 +1,490 @@
+{
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+            "POST /api/customers retorna 201": {
+                "name": "POST /api/customers retorna 201",
+                "path": "::POST /api/customers retorna 201",
+                "id": "ff7a4808d002916635af84fb9b90a149",
+                "passes": 1,
+                "fails": 0
+            },
+            "POST /api/customers retorna os dados esperados": {
+                "name": "POST /api/customers retorna os dados esperados",
+                "path": "::POST /api/customers retorna os dados esperados",
+                "id": "5a5ad7d66e89ddbd7cc52948023e711b",
+                "passes": 1,
+                "fails": 0
+            },
+            "GET /api/customers retorna 200": {
+                "fails": 0,
+                "name": "GET /api/customers retorna 200",
+                "path": "::GET /api/customers retorna 200",
+                "id": "1ab988fef9e5c6aa1ae743210f712c83",
+                "passes": 1
+            },
+            "GET /api/customers retorna os dados esperados": {
+                "name": "GET /api/customers retorna os dados esperados",
+                "path": "::GET /api/customers retorna os dados esperados",
+                "id": "3a1e31c01ac0b12ce779b246e887e3e8",
+                "passes": 1,
+                "fails": 0
+            },
+            "GET /api/customers/:id retorna 200": {
+                "fails": 0,
+                "name": "GET /api/customers/:id retorna 200",
+                "path": "::GET /api/customers/:id retorna 200",
+                "id": "520cecfc522230ffe3e82456fcdb89a1",
+                "passes": 1
+            },
+            "GET /api/customers/:id retorna os dados esperados": {
+                "name": "GET /api/customers/:id retorna os dados esperados",
+                "path": "::GET /api/customers/:id retorna os dados esperados",
+                "id": "154a39595e0490df44658ab677f78e4f",
+                "passes": 1,
+                "fails": 0
+            },
+            "PATCH /api/customers/:id retorna 200": {
+                "name": "PATCH /api/customers/:id retorna 200",
+                "path": "::PATCH /api/customers/:id retorna 200",
+                "id": "7fb192553ddc06f8b749fba3e0bb4bbf",
+                "passes": 1,
+                "fails": 0
+            },
+            "PATCH /api/customers/:id retorna os dados esperados": {
+                "fails": 0,
+                "name": "PATCH /api/customers/:id retorna os dados esperados",
+                "path": "::PATCH /api/customers/:id retorna os dados esperados",
+                "id": "29ab37f5996a1ab043970c9b524bb3e6",
+                "passes": 1
+            },
+            "DELETE /api/customers/:id retorna 200": {
+                "id": "dca4bb595d1cf20115ba52e889a9e6e6",
+                "passes": 1,
+                "fails": 0,
+                "name": "DELETE /api/customers/:id retorna 200",
+                "path": "::DELETE /api/customers/:id retorna 200"
+            },
+            "DELETE /api/customers/:id retorna os dados esperados": {
+                "path": "::DELETE /api/customers/:id retorna os dados esperados",
+                "id": "3ee6fafa6ee6fa629fb3b33f6e07ff00",
+                "passes": 1,
+                "fails": 0,
+                "name": "DELETE /api/customers/:id retorna os dados esperados"
+            },
+            "POST /api/products retorna 201": {
+                "name": "POST /api/products retorna 201",
+                "path": "::POST /api/products retorna 201",
+                "id": "a983a892e33fe9e5f078f75972730ed6",
+                "passes": 1,
+                "fails": 0
+            },
+            "POST /api/products retorna os dados esperados": {
+                "id": "f9b89ea714928a56e9cdb32dabf1b4ea",
+                "passes": 1,
+                "fails": 0,
+                "name": "POST /api/products retorna os dados esperados",
+                "path": "::POST /api/products retorna os dados esperados"
+            },
+            "GET /api/products retorna 200": {
+                "name": "GET /api/products retorna 200",
+                "path": "::GET /api/products retorna 200",
+                "id": "a368b9500047b2f7707a34ceb6053def",
+                "passes": 1,
+                "fails": 0
+            },
+            "GET /api/products retorna os dados esperados": {
+                "fails": 0,
+                "name": "GET /api/products retorna os dados esperados",
+                "path": "::GET /api/products retorna os dados esperados",
+                "id": "6537aa2bd4977b1961cb17f34d204b84",
+                "passes": 1
+            },
+            "GET /api/products/:id retorna 200": {
+                "passes": 1,
+                "fails": 0,
+                "name": "GET /api/products/:id retorna 200",
+                "path": "::GET /api/products/:id retorna 200",
+                "id": "3ce5554d2f4acc1ff18f08a1392a4254"
+            },
+            "GET /api/products/:id retorna os dados esperados": {
+                "path": "::GET /api/products/:id retorna os dados esperados",
+                "id": "e9acf20d5e431b709ed8b3c7fc7e0fbc",
+                "passes": 1,
+                "fails": 0,
+                "name": "GET /api/products/:id retorna os dados esperados"
+            },
+            "PATCH /api/products/:id retorna 200": {
+                "name": "PATCH /api/products/:id retorna 200",
+                "path": "::PATCH /api/products/:id retorna 200",
+                "id": "3823e3d6580555a2a9843ce4a6c9f10a",
+                "passes": 1,
+                "fails": 0
+            },
+            "PATCH /api/products/:id retorna os dados esperados": {
+                "path": "::PATCH /api/products/:id retorna os dados esperados",
+                "id": "15deced6db0d91008e083a1068adab94",
+                "passes": 1,
+                "fails": 0,
+                "name": "PATCH /api/products/:id retorna os dados esperados"
+            },
+            "DELETE /api/products/:id retorna 200": {
+                "passes": 1,
+                "fails": 0,
+                "name": "DELETE /api/products/:id retorna 200",
+                "path": "::DELETE /api/products/:id retorna 200",
+                "id": "2c27b613869593d9dcd3557450935980"
+            },
+            "DELETE /api/products/:id retorna os dados esperados": {
+                "id": "636875ec8327502b8ed2b630f40360d7",
+                "passes": 1,
+                "fails": 0,
+                "name": "DELETE /api/products/:id retorna os dados esperados",
+                "path": "::DELETE /api/products/:id retorna os dados esperados"
+            }
+        }
+    },
+    "metrics": {
+        "http_reqs{operacao:clientes_criar}": {
+            "count": 1,
+            "rate": 0.7805711470305668,
+            "thresholds": {
+                "count>0": false
+            }
+        },
+        "data_received": {
+            "count": 5029,
+            "rate": 3925.4922984167206
+        },
+        "checks{operacao:produtos_excluir}": {
+            "passes": 2,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "http_reqs{operacao:produtos_criar}": {
+            "count": 1,
+            "rate": 0.7805711470305668,
+            "thresholds": {
+                "count>0": false
+            }
+        },
+        "checks{operacao:clientes_excluir}": {
+            "passes": 2,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "http_req_failed{operacao:clientes_criar}": {
+            "passes": 0,
+            "fails": 1,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "http_req_tls_handshaking": {
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "http_reqs{operacao:produtos_consultar}": {
+            "count": 1,
+            "rate": 0.7805711470305668,
+            "thresholds": {
+                "count>0": false
+            }
+        },
+        "http_req_failed{operacao:clientes_atualizar}": {
+            "passes": 0,
+            "fails": 1,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "http_reqs{operacao:produtos_atualizar}": {
+            "rate": 0.7805711470305668,
+            "count": 1,
+            "thresholds": {
+                "count>0": false
+            }
+        },
+        "http_req_failed{operacao:produtos_consultar}": {
+            "passes": 0,
+            "fails": 1,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "checks{operacao:clientes_consultar}": {
+            "passes": 2,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "http_req_failed{operacao:clientes_listar}": {
+            "passes": 0,
+            "fails": 1,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "checks{operacao:produtos_consultar}": {
+            "passes": 2,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "checks{operacao:produtos_listar}": {
+            "passes": 2,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "data_sent": {
+            "count": 3477,
+            "rate": 2714.045878225281
+        },
+        "http_reqs{operacao:produtos_listar}": {
+            "count": 1,
+            "rate": 0.7805711470305668,
+            "thresholds": {
+                "count>0": false
+            }
+        },
+        "http_reqs{operacao:clientes_listar}": {
+            "count": 1,
+            "rate": 0.7805711470305668,
+            "thresholds": {
+                "count>0": false
+            }
+        },
+        "http_req_blocked": {
+            "min": 0,
+            "med": 0,
+            "max": 4.5132,
+            "p(90)": 0.5368,
+            "p(95)": 2.5250000000000004,
+            "avg": 0.5078909090909092
+        },
+        "http_req_failed{operacao:clientes_consultar}": {
+            "passes": 0,
+            "fails": 1,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "vus_max": {
+            "value": 2,
+            "min": 2,
+            "max": 2
+        },
+        "http_req_failed{operacao:produtos_atualizar}": {
+            "passes": 0,
+            "fails": 1,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "http_reqs{operacao:clientes_excluir}": {
+            "count": 1,
+            "rate": 0.7805711470305668,
+            "thresholds": {
+                "count>0": false
+            }
+        },
+        "checks": {
+            "passes": 20,
+            "fails": 0,
+            "value": 1
+        },
+        "checks{operacao:clientes_atualizar}": {
+            "passes": 2,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "iterations": {
+            "count": 2,
+            "rate": 1.5611422940611337
+        },
+        "http_reqs{operacao:clientes_consultar}": {
+            "count": 1,
+            "rate": 0.7805711470305668,
+            "thresholds": {
+                "count>0": false
+            }
+        },
+        "http_req_receiving": {
+            "med": 0.6491,
+            "max": 0.959,
+            "p(90)": 0.7951,
+            "p(95)": 0.87705,
+            "avg": 0.5072363636363637,
+            "min": 0
+        },
+        "checks{operacao:produtos_atualizar}": {
+            "passes": 2,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "vus": {
+            "max": 2,
+            "value": 2,
+            "min": 2
+        },
+        "http_req_failed{operacao:produtos_excluir}": {
+            "passes": 0,
+            "fails": 1,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "http_req_failed{operacao:clientes_excluir}": {
+            "passes": 0,
+            "fails": 1,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "http_req_connecting": {
+            "med": 0,
+            "max": 4.5132,
+            "p(90)": 0.5368,
+            "p(95)": 2.5250000000000004,
+            "avg": 0.5078909090909092,
+            "min": 0
+        },
+        "checks{operacao:clientes_listar}": {
+            "passes": 2,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "http_req_sending": {
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "http_req_failed{operacao:produtos_listar}": {
+            "passes": 0,
+            "fails": 1,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "http_req_failed{operacao:produtos_criar}": {
+            "passes": 0,
+            "fails": 1,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "http_req_waiting": {
+            "med": 13.0818,
+            "max": 142.548,
+            "p(90)": 80.7503,
+            "p(95)": 111.64914999999999,
+            "avg": 32.6192,
+            "min": 7.331
+        },
+        "http_reqs": {
+            "count": 11,
+            "rate": 8.586282617336234
+        },
+        "http_reqs{operacao:produtos_excluir}": {
+            "count": 1,
+            "rate": 0.7805711470305668,
+            "thresholds": {
+                "count>0": false
+            }
+        },
+        "http_req_duration": {
+            "p(95)": 112.3456,
+            "avg": 33.126436363636365,
+            "min": 7.9004,
+            "med": 13.0818,
+            "max": 143.1971,
+            "p(90)": 81.4941
+        },
+        "http_reqs{operacao:clientes_atualizar}": {
+            "count": 1,
+            "rate": 0.7805711470305668,
+            "thresholds": {
+                "count>0": false
+            }
+        },
+        "checks{operacao:produtos_criar}": {
+            "passes": 2,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "http_req_duration{expected_response:true}": {
+            "p(95)": 112.3456,
+            "avg": 33.126436363636365,
+            "min": 7.9004,
+            "med": 13.0818,
+            "max": 143.1971,
+            "p(90)": 81.4941
+        },
+        "checks{operacao:clientes_criar}": {
+            "fails": 0,
+            "passes": 2,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "iteration_duration": {
+            "avg": 1144.2307500000002,
+            "min": 1098.9443,
+            "med": 1144.2307500000002,
+            "max": 1189.5172,
+            "p(90)": 1180.45991,
+            "p(95)": 1184.988555
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 11,
+            "value": 0
+        }
+    }
+}
